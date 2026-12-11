@@ -48,6 +48,7 @@ def menu_principal():
             print(f"Grupo seleccionado: {grupo}")
             if grupo == "posts":
                 menu_posts()
+                continue
             else:
                 print(
                     f"Las operaciones para '{grupo}' deben ser implementadas "
